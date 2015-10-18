@@ -5,7 +5,7 @@ You can install a developer build of the extension from an external source (not 
 ## Chrome
 NOTE: Chrome will disable developer extensions upon restart. If you wish to keep using the developer build remember to re-enable it.
 ### Enable Developer Mode
-1. Click the menu bar in the top right -> More tools -> Extensions (Or click this [link](chrome://extensions/) ).
+1. Click the menu bar in the top right -> More tools -> Extensions (Or go to chrome://extensions/ ).
 2. The top right of the extension page shows a checkbox saying `developer mode`, enable this.
 3. After enabling developer mode you will now have three extra buttons at the top of the extension list.
 
@@ -18,6 +18,6 @@ NOTE: Chrome will disable developer extensions upon restart. If you wish to keep
 
 ### Installing packed extension (.crx)
 1. Download the packed extension file (.crx)
-2. Open the extensions page in chrome ([link](chrome://extensions/))
+2. Open the extensions page in chrome (Or go to chrome://extensions/ )
 3. Drag the extension file onto the extensions page.
 4. The extension will be installed.
