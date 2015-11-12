@@ -9,6 +9,7 @@ Firstly I will never share *any* information that you pass to me with a third pa
 This is probably the most useful to me as I am able to see all of the webpage environment and can run my code against *exactly* the same page you are.
 
 ### Chrome
+1. Go to the YouTube page you are encountering the problem.
 1. Click the `menu` button in the top right of chrome.
 2. Go to more tools -> Save Page as (or click `Ctrl`+ `S`).
 3. Select a destination to save the webpage copy to.
